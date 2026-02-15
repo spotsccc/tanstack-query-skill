@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "author": "spotsccc",
+  "date": "February 2026",
+  "abstract": "Best practices, patterns, and anti-patterns for TanStack Query (React Query) v5. Contains 27 rules across 7 categories covering query keys, custom hooks, mutations, error handling, performance, anti-patterns, and common patterns. Each rule includes detailed explanations and real-world code examples.",
+  "references": [
+    "https://tanstack.com/query/latest",
+    "https://tkdodo.eu/blog/practical-react-query",
+    "https://tkdodo.eu/blog/effective-react-query-keys",
+    "https://tkdodo.eu/blog/mastering-mutations-in-react-query",
+    "https://tkdodo.eu/blog/react-query-error-handling",
+    "https://tkdodo.eu/blog/react-query-fa-qs"
+  ]
+}
